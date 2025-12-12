@@ -1,0 +1,103 @@
+Step 1: Create a folder on your system
+
+Example:
+
+mkdir git-learning
+cd git-learning
+
+
+Or manually create a folder and open it.
+
+🚀 Step 2: Initialize Git
+
+Inside the folder, run:
+
+git init
+
+
+This creates an empty local Git repository.
+✅ What does git init do? (Human-understandable)
+
+Imagine you have a normal folder on your computer.
+Git does not track anything in it by default.
+
+When you run:
+
+git init
+
+
+you are telling Git:
+
+👉 “Start watching this folder. I want to track changes here.”
+
+🧠 Why is it necessary?
+
+Because Git needs a special hidden folder called .git to store:
+
+commit history
+
+branches
+
+logs
+
+configurations
+
+version info
+
+Without this .git folder, Git cannot work.
+
+git init creates that folder.
+tep 3: Add files
+
+Create any file, for example:
+
+echo "This is my git learning repo" > readme.txt
+
+
+Or create manually.
+Step 4: Add the file to staging
+git add .
+
+
+This tells Git: “Track these files!”
+
+🚀 Step 5: Commit
+git commit -m "Initial commit"
+
+
+This saves your changes in Git history.
+tep 6: Create a new repository on GitHub
+
+Go to GitHub
+
+Click New Repository
+
+Give it a name → git-learning
+
+Don’t add README (optional)
+
+Create repo
+
+GitHub will show you a URL like:
+
+https://github.com/your-username/git-learning.git
+
+🚀 Step 7: Connect your local repo to GitHub
+git remote add origin https://github.com/your-username/git-learning.git
+What does this command mean?
+git remote add origin https://github.com/your-username/git-learning.git
+
+
+Let’s break this into parts:
+
+🔹 git remote add
+
+You are telling Git:
+
+👉 “Add a connection to a remote repository.”
+
+🔹 origin
+
+This is just a nickname used for the remote URL.
+👉 “Connect my local project to this GitHub project.”
+or the first push: git branch -M main git push -u origin main
